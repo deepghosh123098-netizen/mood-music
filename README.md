@@ -63,9 +63,6 @@ python goodui.py
 
 1. Download [FER-2013 dataset](https://www.kaggle.com/datasets/msambare/fer2013) and place `fer2013.zip` in the project folder
 2. Extract:
-   ```bash
-   python aaa.py
-   ```
 3. Train:
    ```bash
    python train_model.py
